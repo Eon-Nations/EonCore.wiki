@@ -4,5 +4,6 @@ Part of the server experience in Minecraft is commands. It is where players can 
 
 
 Commands
- - AdminGUICommand 
+ - AdminGUICommand (Opens main management menu for Admins)
+ - BackCommand (Sends player back to their previous death location. In code it sends a Bukkit event to the BackDeathListener to be taken care of)
  - 
