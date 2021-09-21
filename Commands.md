@@ -11,4 +11,10 @@ Part of the server experience in Minecraft is commands. It is where players can 
 * **CommandSpyCommand** (Sends all command usage from the server to admins if toggled)
 * **CreativeCommand** (Simple command to switch to creative mode)
 * **DirectMessageCommand** (Command to send a private message to another player. Can be used by everyone)
-* **DiscordCommand
+* **DiscordCommand** (Sends the player a message with the current Discord invite)
+* **DisposalCommand** (Opens a GUI for anyone to dump items into to be trashed for convenience)
+* **EnderChestCommand** (Opens a virtual ender chest wherever a player is)
+* **ExtinguishCommand** (Enables Admins to extinguish players who are burning in game)
+* **FeedCommand** (Fills the player's food bar and gives saturation to imitate food behavior)
+* **FixCommand** (Players can fix items in their hand or all of the items in their inventory)
+* **FlyCommand** (
