@@ -30,4 +30,4 @@ Part of the server experience in Minecraft is commands. It is where players can 
 * **MutedCommand** (Moderation can see everyone who is muted and why. And if they need to, unmute them)
 * **NightVisionCommand** (Gives infinite night vision on the executer or anyone else. Used for moderation)
 * **PickupCommand** (Enables/disables pickup for a player. Used by moderation)
-* **PlaytimeCommand** (Sends the amount of playtime a player has on the server) **NOT FINISHED YET**
+* **PlaytimeCommand** (Sends the amount of playtime a player has on the server) **Not Finished Yet**
