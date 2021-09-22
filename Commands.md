@@ -1,5 +1,3 @@
-# Commands
-
 ## Description
 Part of the server experience in Minecraft is commands. It is where players can interact directly with the server and benefit from the external code. Most of the commands in this plugin are quality of life, while others are for moderation and keeping the server in a healthy state. The implementation of each commands varies widely. Some command classes are huge and some are small, depending on how hard the task was. Here's the full list of commands and a brief description of what each one does so reading through the repository is easier.
 
